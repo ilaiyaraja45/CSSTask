@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form Design</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="task1.css">
+</head>
+<body>
+    <div class="loginbox">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" class="avatar">
+        <h1>Login Here</h1>
+        <form>
+            <p>Username</p>
+            <input type="text" placeholder="Enter Username" required>
+            <p>Password</p>
+            <input type="password" id="password" minlength="6" placeholder="Enter Password" required>
+            <i class="fa-solid fa-eye" id="toggle"></i>
+            <input type="submit"  value="Login">
+            <a href="#">Lost your password?</a><br>
+            <a href="#">Don't have an account?</a>
+        </form>
+    </div>
+</body>
+<script>
+const password = document.getElementById("password");
+const toggle = document.getElementById("toggle");
+toggle.onclick = function () {
+  if (password.type === "password") {
+    password.type = "text";
+    toggle.classList.remove("fa-eye");
+    toggle.classList.add("fa-eye-slash");
+  } else {
+    password.type = "password";
+    toggle.classList.remove("fa-eye-slash");
+    toggle.classList.add("fa-eye");
+  }
+};
+</script>
+</html>

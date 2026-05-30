@@ -1,0 +1,27 @@
+.container{
+  display: grid;
+  grid-template-columns: 2fr 2fr;
+  background-color: dodgerblue;
+  padding: 10px;
+  gap: 10px;
+}
+.container div {
+  background-color: #f1f1f1;
+  padding: 15px;
+  font-size: 30px;
+  text-align: center;
+}
+
+/*flex */
+.header {
+  display: flex;
+  background-color: red;
+  height: 200px;
+}
+
+.header div {
+  background-color: #f1f1f1;
+  margin: 20px;
+  padding: 25px;
+  font-size: 30px;
+}
